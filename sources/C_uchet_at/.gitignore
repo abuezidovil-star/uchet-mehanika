@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+build/
+dist/
+*.spec
+.wine-win7/
+data/fleet.db
+data/settings.json
+backup/*
+!backup/.gitkeep
+results/*
+!results/.gitkeep
+runtime/*
+!runtime/.gitkeep

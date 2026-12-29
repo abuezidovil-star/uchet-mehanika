@@ -1,0 +1,6 @@
+*.xlsx binary
+*.xlsb binary
+*.xls binary
+*.docx binary
+*.db binary
+*.svg -text

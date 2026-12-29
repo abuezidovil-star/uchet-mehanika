@@ -1,0 +1,32 @@
+﻿__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Тяжёлые офлайн-компоненты не хранятся в Git: runtime и vendor
+# входят в Clean-установщик (GitHub Releases) и в полный архив.
+runtime/
+vendor/
+
+# Временные артефакты сборки и архивы
+build/
+dist/
+Дистрибутивы/
+*.zip
+*.spec.bak
+*.log
+*.bak
+
+# Рабочие данные и копии (в публичном репозитории только чистая база)
+backup/
+results/
+data/*
+!data/uchet.db
+!data/.gitkeep
+
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini

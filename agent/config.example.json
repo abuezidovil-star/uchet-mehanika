@@ -1,0 +1,6 @@
+{
+  "vk_token": "ВСТАВЬТЕ_ТОКЕН_СООБЩЕСТВА_VK",
+  "group_id": 0,
+  "allowed_user_ids": [0],
+  "wait": 25
+}

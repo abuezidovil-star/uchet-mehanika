@@ -30,3 +30,8 @@ data/*
 .vscode/
 Thumbs.db
 desktop.ini
+
+# Секреты удалённого агента
+agent/config.json
+agent/*.log
+agent/__pycache__/

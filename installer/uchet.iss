@@ -136,6 +136,7 @@ Source: "{#SourceRoot}\core\*"; DestDir: "{app}\core"; Flags: ignoreversion recu
 Source: "{#SourceRoot}\ui\*"; DestDir: "{app}\ui"; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "{#SourceRoot}\sources\*"; DestDir: "{app}\sources"; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "{#SourceRoot}\templates\*"; DestDir: "{app}\templates"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "{#SourceRoot}\agent\*"; DestDir: "{app}\agent"; Excludes: "config.json,*.log,__pycache__"; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "{#SourceRoot}\runtime\*"; DestDir: "{app}\runtime"; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "{#SourceRoot}\vendor\*"; DestDir: "{app}\vendor"; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "{#DataRoot}\*"; DestDir: "{app}\data"; Excludes: "*.db-wal,*.db-shm,*.tmp,*.log"; Flags: {#DataFlags}
@@ -144,6 +145,7 @@ Source: "{#DataRoot}\*"; DestDir: "{app}\data"; Excludes: "*.db-wal,*.db-shm,*.t
 Name: "{group}\{#ShortcutName}"; Filename: "{app}\{#LauncherExe}"; Parameters: "{#LauncherArgs}"; WorkingDir: "{app}"; IconFilename: "{app}\uchet.ico"
 Name: "{group}\Папка с данными"; Filename: "{app}\data"
 Name: "{group}\Удалить программу"; Filename: "{uninstallexe}"
+Name: "{group}\Удалённый агент VK"; Filename: "{app}\agent\start_vk_agent.bat"; WorkingDir: "{app}"; IconFilename: "{app}\uchet.ico"
 Name: "{autodesktop}\{#ShortcutName}"; Filename: "{app}\{#LauncherExe}"; Parameters: "{#LauncherArgs}"; WorkingDir: "{app}"; IconFilename: "{app}\uchet.ico"; Tasks: desktopicon
 
 [Dirs]
